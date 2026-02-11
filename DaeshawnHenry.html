@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daeshawn Henry - Software Developer</title>
+
+    <link rel="icon" type="image/png" href="icons/fav.png" />
+
+    <!-- Your CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Three.js (required for Vanta.js) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+
+    <!-- Vanta.js -->
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.fog.min.js"></script>
+
+    <style>
+      /* Fallback styles in case CSS doesn't load */
+      body {
+        margin: 0;
+        padding: 0;
+        font-family:
+          Inter,
+          -apple-system,
+          sans-serif;
+        background: #0a0a0f;
+        color: #f0f0f3;
+        min-height: 100vh;
+        cursor:
+          url("icons/arrow.png") 16 16,
+          auto;
+      }
+
+      .loading {
+        text-align: center;
+        padding: 50px;
+        font-size: 1.2rem;
+        color: #00f5ff;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Vanta Background Container -->
+    <div id="vanta-bg"></div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+      <!-- Loading fallback -->
+      <!-- Sticky Navigation -->
+      <nav class="sticky">
+        <div class="nav-container">
+          <ul>
+            <li><a href="index.html" class="logo">Daeshawn Henry</a></li>
+            <li>
+              <a href="https://www.instagram.com/daeshawn_h11"
+                ><i class="fab fa-instagram"></i> Instagram</a
+              >
+            </li>
+            <li>
+              <a href="https://github.com/ApoloTN"
+                ><i class="fab fa-github"></i> GitHub</a
+              >
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/daeshawn-henry-449a6823a/"
+                ><i class="fab fa-linkedin"></i> LinkedIn</a
+              >
+            </li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <!-- Header Section -->
+      <header>
+        <div class="flex-container">
+          <!-- About Me Card -->
+          <div class="about">
+            <h1>Daeshawn Henry</h1>
+            <h2>Software Developer</h2>
+            <p>
+              Software Developer with strong expertise in C, Java, and Python.
+              Proficient in databases such as PostgreSQL, MongoDB, and NoSQL,
+              and comfortable using Linux and virtualization tools like Oracle
+              VM VirtualBox. Specialized in Python and MySQL with solid
+              understanding of Java, JavaScript, and C++. Experienced in HTML
+              and CSS for creating responsive websites.
+            </p>
+            <div class="button-container">
+              <a href="#projects" class="cta-button secondary">See my Work</a>
+              <a href="#contact" class="cta-button">Contact Me</a>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Skills Section -->
+      <section id="skills" class="skills-section">
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-category">
+            <h3><i class="fas fa-code"></i> Programming Languages</h3>
+            <p>Python, Java, C, C++, JavaScript</p>
+          </div>
+          <div class="skill-category">
+            <h3><i class="fas fa-database"></i> Databases</h3>
+            <p>PostgreSQL, MySQL, MongoDB, NoSQL</p>
+          </div>
+          <div class="skill-category">
+            <h3><i class="fas fa-tools"></i> Tools & Platforms</h3>
+            <p>Linux, Git, Oracle VM VirtualBox, Docker</p>
+          </div>
+          <div class="skill-category">
+            <h3><i class="fas fa-laptop-code"></i> Web Development</h3>
+            <p>HTML5, CSS3, JavaScript, Responsive Design</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- How I Can Help Section -->
+      <section id="help">
+        <div class="flex-container">
+          <div class="text-container">
+            <h2>How I Can Help You</h2>
+            <p>
+              I can develop efficient backend systems with Python and Java,
+              create responsive frontend interfaces, design and optimize
+              databases, and build full-stack applications from concept to
+              deployment. Whether you need a custom web application, API
+              development, or database optimization, I deliver clean,
+              maintainable code.
+            </p>
+            <ul class="help-list">
+              <li>
+                <i class="fas fa-check-circle"></i> Full-stack web development
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> Database design &
+                optimization
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> API development &
+                integration
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> Responsive website design
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> Code optimization &
+                debugging
+              </li>
+            </ul>
+          </div>
+          <div class="image-placeholder">
+            <i class="fas fa-code fa-5x"></i>
+            <p>Your Project Here</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <div class="flex-container">
+          <div class="text-container">
+            <h2>Projects</h2>
+            <p>
+              I can develop efficient backend systems with Python and Java,
+              create responsive frontend interfaces, design and optimize
+              databases, and build full-stack applications from concept to
+              deployment. Whether you need a custom web application, API
+              development, or database optimization, I deliver clean,
+              maintainable code.
+            </p>
+            <ul class="help-list">
+              <li>
+                <i class="fas fa-check-circle"></i> Full-stack web development
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> Database design &
+                optimization
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> API development &
+                integration
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> Responsive website design
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> Code optimization &
+                debugging
+              </li>
+            </ul>
+          </div>
+          <div class="image-placeholder">
+            <i class="fas fa-code fa-5x"></i>
+            <p>Your Project Here</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="contact-section">
+        <h2>Get In Touch</h2>
+        <p>Interested in working together? Feel free to reach out!</p>
+
+        <!-- Contact Form -->
+        <div class="contact-form-container">
+          <form id="contactForm" class="contact-form">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                required
+                placeholder="Your Name"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                required
+                placeholder="your.email@example.com"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                required
+                placeholder="What's this about?"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                required
+                placeholder="Tell me about your project..."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="cta-button">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+
+        <div class="contact-divider">
+          <span>or connect via</span>
+        </div>
+
+        <div class="contact-links">
+          <a
+            href="#"
+            onclick="
+              sendEmail();
+              return false;
+            "
+            class="contact-button"
+          >
+            <i class="fas fa-envelope"></i> Email Me
+          </a>
+          <a
+            href="https://github.com/ApoloTN"
+            class="contact-button"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i class="fab fa-github"></i> GitHub
+          </a>
+          <a
+            href="https://www.linkedin.com/in/daeshawn-henry-449a6823a/"
+            class="contact-button"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i class="fab fa-linkedin"></i> LinkedIn
+          </a>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer>
+        <div id="copyright"></div>
+
+        <!-- Flaticon Attribution -->
+        <div class="icon-attribution">
+          <small>
+            Icons by
+            <a href="https://www.flaticon.com/authors/freepik" title="Freepik"
+              >Freepik</a
+            >
+            from
+            <a href="https://www.flaticon.com/" title="Flaticon"
+              >www.flaticon.com</a
+            >
+          </small>
+        </div>
+      </footer>
+    </div>
+
+    <!-- JS Scripts -->
+    <script src="script.js"></script>
+    <script>
+      // Wait for DOM to load
+      document.addEventListener("DOMContentLoaded", function () {
+        // Dynamic copyright year
+        const copyrightElement = document.getElementById("copyright");
+        if (copyrightElement) {
+          copyrightElement.innerHTML =
+            "&copy; " +
+            new Date().getFullYear() +
+            " Daeshawn Henry - All Rights Reserved.";
+        }
+
+        // Check if CSS is loaded by checking for a styled element
+        setTimeout(() => {
+          const testElement = document.querySelector(".about");
+          if (
+            testElement &&
+            window.getComputedStyle(testElement).backgroundColor ===
+              "rgba(0, 0, 0, 0)"
+          ) {
+            // CSS might not be loaded, show fallback
+            document.querySelector(".loading").style.display = "block";
+          }
+        }, 1000);
+
+        // Initialize Vanta.js
+        if (typeof VANTA !== "undefined") {
+          VANTA.FOG({
+            el: "#vanta-bg",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.0,
+            minWidth: 200.0,
+            highlightColor: 0xffc06e,
+            midtoneColor: 0x8d8dff,
+            lowlightColor: 0x4a4aff,
+            baseColor: 0xf9f6f3,
+            blurFactor: 0.6,
+            zoom: 0.8,
+            speed: 1.2,
+          });
+        } else {
+          console.error("Vanta.js not loaded");
+          // Fallback background if Vanta fails
+          document.getElementById("vanta-bg").style.background =
+            "linear-gradient(135deg, #f9f6f3, #f6f3f9)";
+        }
+      });
+    </script>
+  </body>
+</html>
