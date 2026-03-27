@@ -255,6 +255,14 @@ section {
   transition: transform 0.3s ease;
 }
 
+.project-screenshot {
+  display: flex;
+  flex-direction: column; /* stack vertically */
+  align-items: center;
+  justify-content: center;
+  gap: 1.5em; /* space between the two images */
+}
+
 .profile-img:hover {
   transform: scale(1.02);
 }
@@ -499,7 +507,7 @@ section {
   border: 2px solid rgba(0, 245, 255, 0.3);
 }
 
-.image-placeholder i {
+.image-placeholder {
   color: var(--primary-color);
   margin-bottom: 1em;
   opacity: 0.7;

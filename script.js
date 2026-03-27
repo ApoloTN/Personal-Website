@@ -5,7 +5,7 @@ function revealOnScroll() {
   reveals.forEach((element) => {
     const windowHeight = window.innerHeight;
     const elementTop = element.getBoundingClientRect().top;
-    const elementVisible = 100; // Trigger point
+    const elementVisible = 10; // Trigger point
 
     if (elementTop < windowHeight - elementVisible) {
       element.classList.add("active");

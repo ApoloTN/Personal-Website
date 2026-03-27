@@ -53,6 +53,38 @@
         font-size: 1.2rem;
         color: #00f5ff;
       }
+
+      .project-screenshot {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .project-screenshot img {
+        width: 100%;
+        max-width: 500px;
+        height: 350px;
+        object-fit: cover;
+        object-position: top;
+        border-radius: 1em;
+        border: 2px solid rgba(0, 245, 255, 0.4);
+        box-shadow:
+          0 0 25px rgba(0, 245, 255, 0.3),
+          0 0 60px rgba(0, 245, 255, 0.15),
+          0 8px 30px rgba(0, 0, 0, 0.5);
+        transition:
+          box-shadow 0.3s ease,
+          transform 0.3s ease;
+        display: block;
+      }
+
+      .project-screenshot img:hover {
+        box-shadow:
+          0 0 40px rgba(0, 245, 255, 0.5),
+          0 0 80px rgba(0, 245, 255, 0.25),
+          0 12px 40px rgba(0, 0, 0, 0.6);
+        transform: scale(1.02);
+      }
     </style>
   </head>
 
@@ -69,17 +101,19 @@
           <ul>
             <li><a href="index.html" class="logo">Daeshawn Henry</a></li>
             <li>
-              <a href="https://www.instagram.com/daeshawn_h11"
+              <a target="_blank" href="https://www.instagram.com/daeshawn_h11"
                 ><i class="fab fa-instagram"></i> Instagram</a
               >
             </li>
             <li>
-              <a href="https://github.com/ApoloTN"
+              <a target="_blank" href="https://github.com/ApoloTN"
                 ><i class="fab fa-github"></i> GitHub</a
               >
             </li>
             <li>
-              <a href="https://www.linkedin.com/in/daeshawn-henry-449a6823a/"
+              <a
+                target="_blank"
+                href="https://www.linkedin.com/in/daeshawn-henry-449a6823a/"
                 ><i class="fab fa-linkedin"></i> LinkedIn</a
               >
             </li>
@@ -169,9 +203,15 @@
               </li>
             </ul>
           </div>
-          <div class="image-placeholder">
-            <i class="fas fa-code fa-5x"></i>
-            <p>Your Project Here</p>
+          <div class="project-screenshot">
+            <i
+              class="fas fa-code fa-5x"
+              style="
+                color: var(--primary-color);
+                opacity: 0.6;
+                filter: drop-shadow(0 0 20px rgba(0, 245, 255, 0.6));
+              "
+            ></i>
           </div>
         </div>
       </section>
@@ -179,26 +219,51 @@
       <section id="projects">
         <div class="flex-container">
           <div class="text-container">
-            <h2>Projects</h2>
+            <h2>Sudo Clash Royale (C Project)</h2>
             <p>
-              I can develop efficient backend systems with Python and Java,
-              create responsive frontend interfaces, design and optimize
-              databases, and build full-stack applications from concept to
-              deployment. Whether you need a custom web application, API
-              development, or database optimization, I deliver clean,
-              maintainable code.
+              Sudo Clash Royale is a C-based project where I built a simplified
+              backend simulation of core mechanics from my favourite mobile
+              game, Clash Royale. The goal was to bring together the concepts
+              I’ve learned and apply them in a more practical, game-inspired
+              system.
+            </p>
+
+            <h3>Features</h3>
+            <p>
+              The program includes an interactive user menu that allows players
+              to manage their progression. One of the main features is a “lucky
+              chest” system, where rewards are generated based on factors like
+              the player’s level and arena. I implemented probability logic and
+              used 2D arrays to map reward distributions and determine outcomes.
+            </p>
+
+            <p>
+              I also designed a card and deck management system. Each user has a
+              collection of cards stored in an array, with the ability to add or
+              remove cards from their deck. Players can upgrade cards depending
+              on how many copies they own and how much gold they have, closely
+              mirroring the original game.
+            </p>
+
+            <h3>What I Learned</h3>
+            <p></p>
+            <p>
+              This project reinforced key programming concepts such as arrays
+              (including 2D arrays), structured data organization, conditional
+              logic, and user-driven program flow. It also solidified my
+              understanding of C features like makefiles, structs, enums, and
+              pointers, as well as how to manage user data that can be updated
+              dynamically. Additionally, it gave me insight into how game
+              systems handle randomness, progression, and resource balancing.
             </p>
             <ul class="help-list">
+              <li><i class="fas fa-check-circle"></i> Expandable design</li>
               <li>
-                <i class="fas fa-check-circle"></i> Full-stack web development
+                <i class="fas fa-check-circle"></i> Backend logic simulation
               </li>
               <li>
-                <i class="fas fa-check-circle"></i> Database design &
-                optimization
-              </li>
-              <li>
-                <i class="fas fa-check-circle"></i> API development &
-                integration
+                <i class="fas fa-check-circle"></i> 2D array usage for rewards
+                and cards, Pointers & Structs !!
               </li>
               <li>
                 <i class="fas fa-check-circle"></i> Responsive website design
@@ -209,11 +274,119 @@
               </li>
             </ul>
           </div>
-          <div class="image-placeholder">
-            <i class="fas fa-code fa-5x"></i>
-            <p>Your Project Here</p>
+          <div class="project-screenshot">
+            <img src="images/Clash.png" alt="Sudo Clash Royale Screenshot" />
+            <img src="images/Clash2.png" alt="Sudo Clash Royale Screenshot" />
           </div>
         </div>
+      </section>
+
+      <!-- Movie Weekend Planner Project -->
+      <section id="movie-planner">
+        <div class="flex-container">
+          <div class="project-screenshot">
+            <img
+              src="images/Movie.png"
+              alt="Movie Weekend Planner Screenshot"
+            />
+            <img
+              src="images/MoviePlanner2.png"
+              alt="Movie Weekend Planner Order Form"
+            />
+          </div>
+          <div class="text-container">
+            <h2>Movie Weekend Planner (Full-Stack Web App)</h2>
+            <p>
+              A full-stack web application built with Node.js and Express that
+              lets users plan their movie nights by ordering films across
+              streaming services. The app features a clean order form, live
+              statistics tracking, and a full admin panel for managing services
+              and movie catalogs.
+            </p>
+
+            <h3>Features</h3>
+            <p>
+              Users can browse available streaming services, place movie orders,
+              and view real-time stats on popular picks. An admin panel allows
+              adding, editing, and removing services and movies on the fly — all
+              without restarting the server. The app uses server-side rendering
+              with Pug templates and a REST API for all data operations.
+            </p>
+
+            <h3>What I Learned</h3>
+            <p>
+              This project deepened my understanding of full-stack architecture
+              — from designing RESTful routes with Express to rendering dynamic
+              pages with Pug templates. I also tackled real-world challenges
+              like unique ID management across data sets, safely handling
+              deleted records in statistics, and building a shared navigation
+              partial to keep the UI consistent across all pages.
+            </p>
+
+            <ul class="help-list">
+              <li>
+                <i class="fas fa-check-circle"></i> Express.js REST API (GET,
+                POST, PUT, DELETE)
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> Server-side rendering with
+                Pug templates
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> Admin panel for live content
+                management
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> JSON-based data persistence
+                & unique ID logic
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> Client-side JS for dynamic
+                order form interactions
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- GitHub CTA -->
+      <section id="more-projects" style="text-align: center; padding: 3em">
+        <h2
+          style="
+            font-size: clamp(1.8rem, 4vw, 2.8rem);
+            margin-bottom: 0.5em;
+            background: var(--gradient-3);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            filter: drop-shadow(0 0 20px rgba(0, 245, 255, 0.5));
+          "
+        >
+          <i
+            class="fab fa-github"
+            style="-webkit-text-fill-color: var(--primary-color)"
+          ></i>
+          There's More Where That Came From
+        </h2>
+        <p
+          style="
+            color: var(--text-secondary);
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 2em;
+          "
+        >
+          These are just a few highlights — head over to my GitHub to see
+          everything I've been building.
+        </p>
+        <a
+          href="https://github.com/ApoloTN"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="cta-button"
+        >
+          <i class="fab fa-github"></i> View All Projects on GitHub
+        </a>
       </section>
 
       <!-- Contact Section -->
